@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapLab | Solicitud de equipos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a class="logo" href="index.html">SnapLab</a>
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="index.html">Catálogo</a>
+      <a href="mis-solicitudes.html">Mis solicitudes</a>
+      <a class="boton" href="login.html">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main class="contenedor contenedor-medio">
+    <a class="volver" href="index.html">← Volver al catálogo</a>
+
+    <section class="hero">
+      <p class="hero-etiqueta">Formato de solicitud</p>
+      <h1>Solicitud de equipos</h1>
+      <p>Ingeniería de Software · Completa el formato para reservar equipos del laboratorio.</p>
+      <dl class="hero-datos">
+        <div><dt>Laboratorio</dt><dd>L-101</dd></div>
+        <div><dt>Encargado</dt><dd>Ayudante de laboratorio</dd></div>
+        <div><dt>Solicitud N°</dt><dd>Al enviar</dd></div>
+      </dl>
+    </section>
+
+    <div class="aviso aviso-error" role="alert">
+      Ese equipo ya está reservado en ese horario. Prueba con otra hora u otro día.
+    </div>
+
+    <form class="formulario" novalidate>
+
+      <fieldset>
+        <legend>Solicitante</legend>
+        <div class="campo">
+          <label for="solicitante">Nombre completo</label>
+          <input type="text" id="solicitante" name="solicitante" placeholder="Ej.: Ana Pérez" required>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="id-banner">ID Banner</label>
+            <input type="text" id="id-banner" name="id-banner" placeholder="Ej.: A00000000" required>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" placeholder="ana@ejemplo.com" required>
+            <p class="error-campo">Escribe un correo válido.</p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Docente a cargo</legend>
+        <div class="fila">
+          <div class="campo">
+            <label for="docente">Nombre del docente</label>
+            <input type="text" id="docente" name="docente" required>
+          </div>
+          <div class="campo">
+            <label for="correo-docente">Correo del docente</label>
+            <input type="email" id="correo-docente" name="correo-docente" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Reserva y devolución</legend>
+        <div class="fila">
+          <div class="campo">
+            <label for="fecha-reserva">Fecha de reserva</label>
+            <input type="date" id="fecha-reserva" name="fecha-reserva" required>
+            <p class="error-campo">No se aceptan fechas pasadas.</p>
+          </div>
+          <div class="campo">
+            <label for="hora-reserva">Hora de reserva</label>
+            <input type="time" id="hora-reserva" name="hora-reserva" required>
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="fecha-devolucion">Fecha de devolución</label>
+            <input type="date" id="fecha-devolucion" name="fecha-devolucion" required>
+          </div>
+          <div class="campo">
+            <label for="hora-devolucion">Hora de devolución</label>
+            <input type="time" id="hora-devolucion" name="hora-devolucion" required>
+            <p class="error-campo">La devolución debe ser posterior a la reserva.</p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Motivo y lugar de uso</legend>
+        <div class="campo">
+          <label for="motivo">Motivo de la solicitud</label>
+          <textarea id="motivo" name="motivo" rows="3" placeholder="Ej.: clase de robótica del jueves" required></textarea>
+        </div>
+        <div class="campo">
+          <label for="lugar">Lugar de uso</label>
+          <input type="text" id="lugar" name="lugar" placeholder="Ej.: Aula 204" required>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Detalle de la solicitud</legend>
+        <p class="ayuda">Agrega los equipos que necesitas. La devolución y las observaciones las registra el ayudante.</p>
+        <div class="detalle">
+          <div class="detalle-fila detalle-encabezado" aria-hidden="true">
+            <span>Cantidad</span><span>Dispositivo</span><span></span>
+          </div>
+          <div class="detalle-fila">
+            <input type="number" min="1" value="1" aria-label="Cantidad">
+            <select aria-label="Dispositivo">
+              <option value="">Selecciona un equipo</option>
+              <option>Portátil</option>
+              <option>Tablet</option>
+              <option>Kit LEGO Mindstorms</option>
+            </select>
+            <button class="boton boton-secundario boton-pequeno" type="button">Quitar</button>
+          </div>
+          <div class="detalle-fila">
+            <input type="number" min="1" value="1" aria-label="Cantidad">
+            <select aria-label="Dispositivo">
+              <option value="">Selecciona un equipo</option>
+              <option>Portátil</option>
+              <option>Tablet</option>
+              <option>Kit LEGO Mindstorms</option>
+            </select>
+            <button class="boton boton-secundario boton-pequeno" type="button">Quitar</button>
+          </div>
+        </div>
+        <button class="boton boton-secundario boton-pequeno" type="button">+ Agregar equipo</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Compromiso</legend>
+        <p class="texto-compromiso">
+          Me comprometo a emplear los equipos de manera correcta dentro de las instalaciones indicadas y con todas las
+          seguridades necesarias para protegerlos. Me haré responsable por los daños físicos y de funcionamiento
+          (externos e internos) causados a los equipos bajo mi cargo y aceptaré las sanciones correspondientes.
+        </p>
+        <label class="casilla">
+          <input type="checkbox" name="acepto" required>
+          Acepto el compromiso
+        </label>
+        <div class="campo">
+          <label for="firma">Firma digital del docente responsable (nombre completo)</label>
+          <input type="text" id="firma" name="firma" required>
+        </div>
+      </fieldset>
+
+      <div class="acciones">
+        <a class="boton boton-secundario" href="index.html">Cancelar</a>
+        <button class="boton" type="submit">Enviar solicitud</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <p>SnapLab — inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
+  </footer>
+</body>
+</html>
