@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapLab | Catálogo de equipos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a class="logo" href="index.html">SnapLab</a>
+    <nav class="menu" aria-label="Navegación principal">
+      <a href="index.html" aria-current="page">Catálogo</a>
+      <a href="mis-solicitudes.html">Mis solicitudes</a>
+      <a class="boton" href="login.html">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section class="intro">
+      <h1>Catálogo de equipos</h1>
+      <p>Consulta qué equipos del laboratorio están disponibles y solicita tu préstamo.</p>
+    </section>
+
+    <section class="rejilla" aria-label="Lista de equipos">
+      <article class="tarjeta">
+        <span class="etiqueta">Computador</span>
+        <h2>Portátil 01</h2>
+        <p>Portátil con VS Code y Git instalados.</p>
+        <span class="estado disponible">Disponible</span>
+        <button class="boton" type="button">Solicitar</button>
+      </article>
+
+      <article class="tarjeta">
+        <span class="etiqueta">Computador</span>
+        <h2>Portátil 02</h2>
+        <p>Portátil con entorno de Java y Python.</p>
+        <span class="estado prestamo">En préstamo</span>
+        <button class="boton" type="button" disabled>Solicitar</button>
+      </article>
+
+      <article class="tarjeta">
+        <span class="etiqueta">Tablet</span>
+        <h2>Tablet 01</h2>
+        <p>Tablet de 10 pulgadas para pruebas de apps.</p>
+        <span class="estado disponible">Disponible</span>
+        <button class="boton" type="button">Solicitar</button>
+      </article>
+
+      <article class="tarjeta">
+        <span class="etiqueta">Kit LEGO</span>
+        <h2>Mindstorms 01</h2>
+        <p>Kit LEGO Mindstorms con sensores y motores.</p>
+        <span class="estado mantenimiento">En mantenimiento</span>
+        <button class="boton" type="button" disabled>Solicitar</button>
+      </article>
+
+      <article class="tarjeta">
+        <span class="etiqueta">Kit LEGO</span>
+        <h2>Mindstorms 02</h2>
+        <p>Kit LEGO Mindstorms con sensores y motores.</p>
+        <span class="estado disponible">Disponible</span>
+        <button class="boton" type="button">Solicitar</button>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>SnapLab — inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
+  </footer>
+</body>
+</html>
