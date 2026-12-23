@@ -17,13 +17,13 @@
 /* Barra superior */
 .topbar { background: var(--tinta); color: #e2e8f0; font-size: 0.8rem; }
 .topbar-contenido { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem 1rem; padding-block: 0.55rem; }
+.topbar a { display: inline-flex; align-items: center; gap: 0.4rem; }
 .topbar a:hover { text-decoration: underline; }
 
 /* Cabecera */
 .navbar { background: #fff; border-bottom: 1px solid var(--linea); }
 .navbar-contenido { display: flex; align-items: center; gap: 1.5rem; padding-block: 0.9rem; }
 .marca { display: flex; align-items: center; gap: 0.5rem; font-size: 1.35rem; font-weight: 700; }
-.marca-icono { font-size: 1.5rem; }
 .buscador {
   flex: 1;
   display: flex;
@@ -36,6 +36,7 @@
   border-radius: 8px;
 }
 .buscador input { flex: 1; min-width: 0; border: none; background: none; font: inherit; font-size: 0.85rem; outline: none; }
+.navbar-enlaces a { display: inline-flex; align-items: center; gap: 0.35rem; }
 .navbar-enlaces { margin-left: auto; display: flex; align-items: center; gap: 1.25rem; font-size: 0.85rem; font-weight: 500; white-space: nowrap; }
 .navbar-enlaces a:hover { color: var(--gris); }
 .navbar-enlaces a:last-child { font-weight: 600; }
@@ -46,7 +47,7 @@
 .subnav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-size: 0.85rem; font-weight: 500; }
 .subnav li a { display: block; padding: 0.85rem 0; border-bottom: 2px solid transparent; }
 .subnav li a:hover, .subnav li a[aria-current="page"] { border-bottom-color: var(--tinta); font-weight: 600; }
-.boton-rojo { padding: 0.45rem 1rem; background: var(--rojo-acento); color: #fff !important; border-radius: 6px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.boton-rojo { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.45rem 1rem; background: var(--rojo-acento); color: #fff !important; border-radius: 6px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
 .boton-rojo:hover { background: #dc2626; }
 
 main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: column; gap: 1.75rem; }
@@ -79,22 +80,31 @@ main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: colum
 .hero-descripcion { color: #cbd5e1; font-size: 0.95rem; max-width: 440px; }
 .hero-botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 1.25rem; }
 .hero-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.hero-chips li { padding: 0.35rem 0.7rem; background: rgba(255, 255, 255, 0.1); border-radius: 6px; font-size: 0.75rem; color: #e2e8f0; }
+.hero-chips li { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.7rem; background: rgba(255, 255, 255, 0.1); border-radius: 6px; font-size: 0.75rem; color: #e2e8f0; }
 
-.hero-visual { position: relative; min-height: 240px; display: flex; align-items: center; justify-content: center; }
-.hero-pantalla { width: 78%; padding: 1rem; background: #0b1220; border: 6px solid #cbd5e1; border-radius: 10px 10px 4px 4px; box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); }
-.hero-pantalla pre { margin-top: 0.6rem; font-size: 0.72rem; line-height: 1.6; color: #7dd3fc; white-space: pre-wrap; }
-.punto { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; }
-.punto.rojo { background: #f87171; } .punto.amarillo { background: #fbbf24; } .punto.verde { background: #4ade80; }
-.hero-robot { position: absolute; right: 0; bottom: 14px; font-size: 4.5rem; filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.4)); }
-.etiqueta-flotante { position: absolute; padding: 0.25rem 0.6rem; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-.etiqueta-verde { top: 0; left: 8%; background: #dcfce7; color: #166534; }
-.etiqueta-blanca { bottom: 0; right: 0; background: #fff; color: var(--tinta); }
+.hero-visual { position: relative; min-height: 300px; }
+.tarjeta-foto { position: absolute; background: #fff; color: var(--tinta); border-radius: 8px; padding: 6px; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35); }
+.tarjeta-foto figcaption { padding: 0.45rem 0.4rem 0.25rem; font-size: 0.68rem; }
+.tarjeta-foto .foto { height: 110px; border-radius: 4px; }
+.tf-portatil { width: 46%; top: 0; left: 0; }
+.tf-portatil .foto { height: 130px; }
+.tf-mindstorms { width: 54%; bottom: 0; left: 18%; z-index: 2; }
+.tf-mindstorms .foto { height: 120px; }
+.tf-tablet { width: 42%; top: 12px; right: 0; }
+.tf-tablet .foto { height: 130px; }
+.chip-ganadores { position: absolute; top: 30%; left: 42%; z-index: 3; display: flex; align-items: center; gap: 0.5rem; padding: 0.45rem 0.8rem; background: #fff; color: var(--tinta); border-radius: 8px; font-size: 0.68rem; line-height: 1.3; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3); }
+.chip-ganadores .icono { color: #d97706; width: 1.3rem; height: 1.3rem; }
+
+/* Iconos y fotos */
+.icono { width: 1.1em; height: 1.1em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.15em; }
+.foto { position: relative; display: grid; place-items: center; overflow: hidden; background: linear-gradient(135deg, #e2e8f0, #f1f5f9); color: #94a3b8; }
+.foto > .icono { width: 2.6rem; height: 2.6rem; stroke-width: 1.4; }
+.foto > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
 /* Categorías */
 .categorias { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.9rem; }
 .categoria { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; padding: 1rem 0.5rem; background: #fff; border: 1px solid var(--linea); border-radius: 10px; font-size: 0.8rem; font-weight: 600; transition: box-shadow 0.15s, transform 0.15s; }
-.categoria span { font-size: 2.2rem; line-height: 1; }
+.categoria span { display: grid; place-items: center; width: 3rem; height: 3rem; font-size: 1.6rem; color: var(--tinta); background: var(--fondo-inicio); border-radius: 10px; }
 .categoria:hover { box-shadow: 0 8px 18px rgba(15, 23, 42, 0.1); transform: translateY(-2px); }
 
 /* Secciones */
@@ -107,7 +117,7 @@ main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: colum
 .equipos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .equipo { overflow: hidden; background: #fff; border: 1px solid var(--linea); border-radius: 10px; transition: box-shadow 0.15s, transform 0.15s; }
 .equipo:hover { box-shadow: 0 8px 18px rgba(15, 23, 42, 0.1); transform: translateY(-2px); }
-.equipo-imagen { display: grid; place-items: center; height: 130px; font-size: 4rem; background: linear-gradient(180deg, #f8fafc, #e8eef6); }
+.equipo-imagen .foto { height: 140px; }
 .equipo-cuerpo { display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 1rem; }
 .equipo-cuerpo h3 { font-size: 0.92rem; }
 .equipo-specs { font-size: 0.78rem; color: var(--gris); }
@@ -121,7 +131,10 @@ main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: colum
 .panel { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.5rem; background: #fff; border: 1px solid var(--linea); border-radius: 10px; }
 .panel h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
 .panel p { font-size: 0.82rem; color: var(--gris); margin-bottom: 0.9rem; max-width: 300px; }
-.panel-emoji { font-size: 3.2rem; line-height: 1; }
+.panel-iconos { display: flex; gap: 0.6rem; font-size: 2.4rem; color: #94a3b8; }
+.panel-iconos-claro { color: #fbbf24; font-size: 3.4rem; }
+.foto-panel { width: 130px; height: 100px; flex-shrink: 0; border-radius: 8px; }
+.marca-icono { display: inline-flex; font-size: 1.5rem; }
 .panel-oscuro { background: linear-gradient(135deg, var(--tinta), #1e293b); color: #fff; border: none; }
 .panel-oscuro p { color: #cbd5e1; }
 .pasos { display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.85rem; counter-reset: paso; }
@@ -131,6 +144,7 @@ main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: colum
 
 /* Beneficios, boletín y pie */
 .beneficios { background: #fff; border-block: 1px solid var(--linea); }
+.beneficios li { display: inline-flex; align-items: center; gap: 0.45rem; }
 .beneficios ul { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 0.9rem; font-size: 0.82rem; font-weight: 500; }
 .boletin { background: #fff; border-bottom: 1px solid var(--linea); }
 .boletin-contenido { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding-block: 1.4rem; }
@@ -150,6 +164,7 @@ main.ancho { padding-block: 1.75rem 2.5rem; display: flex; flex-direction: colum
 /* Responsivo */
 @media (max-width: 900px) {
   .hero-inicio { grid-template-columns: 1fr; padding: 1.75rem; }
+  .hero-visual { min-height: 320px; }
   .categorias { grid-template-columns: repeat(3, 1fr); }
   .doble { grid-template-columns: 1fr; }
   .navbar-contenido { flex-wrap: wrap; }
