@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapLab | Catálogo de equipos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body class="pagina-inicio">
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></symbol>
+    <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2M13 12l5.88-9.8M8 7h8"/><circle cx="12" cy="17" r="5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.5-.7 1.5-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.8.7-1.5 1.5-1.5H16c3.3 0 6-2.7 6-6 0-4.9-4.5-9-10-9z"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+</svg>
+
+  <div class="topbar">
+    <div class="ancho topbar-contenido">
+      <span><svg class="icono" aria-hidden="true"></svg> Reserva tus equipos con anticipación</span>
+      <span class="topbar-derecha">Laboratorio de Software -316 </span>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="ancho navbar-contenido">
+      <a class="marca" href="index.html"><svg class="icono" aria-hidden="true"><use href="#i-flask"/></svg> SnapLab</a>
+      <nav class="navbar-enlaces" aria-label="Principal">
+        <a href="catalogo.html">Catálogo</a>
+        <a href="index.html#proyectos">Concursos &amp; Proyectos</a>
+        <a href="index.html#como-funciona">Cómo funciona</a>
+        <a href="mis-solicitudes.html">Mis solicitudes</a>
+        <a class="pastilla-roja" href="index.html#proyectos">Concursos</a>
+        <a class="btn btn-oscuro btn-chico" href="login.html">Iniciar sesión</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="ancho seccion pagina-catalogo">
+      <a class="volver-inicio" href="index.html">← Volver al inicio</a>
+      <h2>Catálogo de equipos</h2>
+      <p class="seccion-sub">10 tipos de equipo · 47 unidades</p>
+      <ul class="filtros" aria-label="Filtros">
+        <li><a class="filtro activo" href="catalogo.html">Todos</a></li>
+        <li><a class="filtro" href="catalogo.html">Tablets</a></li>
+        <li><a class="filtro" href="catalogo.html">Robótica &amp; Kits LEGO</a></li>
+        <li><a class="filtro" href="catalogo.html">Realidad virtual</a></li>
+        <li><a class="filtro" href="catalogo.html">Laptops gaming</a></li>
+        <li><a class="filtro" href="catalogo.html">Disponibles ahora</a></li>
+      </ul>
+      <div class="equipos">
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/ipad.png" alt="iPad" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Apple iPad</h3>
+            <p class="equipo-tipo">Tablet</p>
+            <p class="equipo-desc">Tablet Apple para pruebas de apps y diseño</p>
+            <div class="tags"><span class="tag">iPadOS</span><span class="tag">Pantalla táctil</span></div>
+            <span class="insignia insignia-disponible">Disponible · 10 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/recorte-tablet.png" alt="Tablet Samsung" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Tablet Samsung Galaxy Tab</h3>
+            <p class="equipo-tipo">Tablet</p>
+            <p class="equipo-desc">Tablet Android para desarrollo y pruebas</p>
+            <div class="tags"><span class="tag">Android</span><span class="tag">Pantalla táctil</span></div>
+            <span class="insignia insignia-disponible">Disponible · 12 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/robot-inventor.png" alt="LEGO Mindstorms Robot Inventor" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>LEGO Mindstorms Robot Inventor</h3>
+            <p class="equipo-tipo">Kit LEGO</p>
+            <p class="equipo-desc">Kit de robótica con hub, motores y sensores</p>
+            <div class="tags"><span class="tag">Robótica</span><span class="tag">Bluetooth</span></div>
+            <span class="insignia insignia-disponible">Disponible · 10 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/recorte-robot.png" alt="LEGO Mindstorms EV3" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>LEGO Mindstorms EV3</h3>
+            <p class="equipo-tipo">Kit LEGO</p>
+            <p class="equipo-desc">Kit de robótica con ladrillo EV3, motores y sensores</p>
+            <div class="tags"><span class="tag">Robótica</span><span class="tag">EV3</span></div>
+            <span class="insignia insignia-disponible">Disponible · 8 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/kat-walk.png" alt="KAT Walk C2 Plus" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>KAT Walk C2 Plus</h3>
+            <p class="equipo-tipo">Realidad virtual</p>
+            <p class="equipo-desc">Caminadora omnidireccional para realidad virtual</p>
+            <div class="tags"><span class="tag">VR</span><span class="tag">Movimiento</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/emotiv-epoc.png" alt="Emotiv EPOC" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Emotiv EPOC</h3>
+            <p class="equipo-tipo">Neurotecnología</p>
+            <p class="equipo-desc">Diadema de electroencefalografía inalámbrica</p>
+            <div class="tags"><span class="tag">EEG</span><span class="tag">Inalámbrico</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/volante-pedales.png" alt="Volante con pedales" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Volante con pedales</h3>
+            <p class="equipo-tipo">Videojuegos</p>
+            <p class="equipo-desc">Volante con pedales para simuladores de conducción</p>
+            <div class="tags"><span class="tag">Simulación</span><span class="tag">Pedales</span></div>
+            <span class="insignia insignia-disponible">Disponible · 2 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/laptop-gaming-1.png" alt="Laptop gaming HP Victus" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Laptop gaming HP Victus</h3>
+            <p class="equipo-tipo">Computador gaming</p>
+            <p class="equipo-desc">Laptop de alto rendimiento para juegos y simulación</p>
+            <div class="tags"><span class="tag">Gaming</span><span class="tag">Windows</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/laptop-gaming-2.png" alt="Laptop gaming Samsung Odyssey" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Laptop gaming Samsung Odyssey</h3>
+            <p class="equipo-tipo">Computador gaming</p>
+            <p class="equipo-desc">Laptop de alto rendimiento con teclado retroiluminado</p>
+            <div class="tags"><span class="tag">Gaming</span><span class="tag">Windows</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/laptop-gaming-3.png" alt="Laptop gaming AVA" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Laptop gaming AVA Direct</h3>
+            <p class="equipo-tipo">Computador gaming</p>
+            <p class="equipo-desc">Laptop de 17 pulgadas con teclado RGB</p>
+            <div class="tags"><span class="tag">Gaming</span><span class="tag">RGB</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-inicio">
+    <div class="ancho pie-columnas">
+      <div>
+        <h4>SnapLab · Laboratorio de Software</h4>
+        <p>Edificio B, Aula 204<br>Lun-Vie: 06:00 - 18:00</p>
+      </div>
+      <div>
+        <h4>Préstamos</h4>
+        <ul><li><a href="catalogo.html">Laptops</a></li><li><a href="catalogo.html">Tablets</a></li><li><a href="catalogo.html">Kits LEGO</a></li><li><a href="#">Normas</a></li></ul>
+      </div>
+      <div>
+        <h4>Iniciativas</h4>
+        <ul><li><a href="index.html#proyectos">Hackathons</a></li><li><a href="index.html#proyectos">Proyectos</a></li><li><a href="index.html#proyectos">Concursos</a></li></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul><li><a href="#">Soporte</a></li><li><a href="solicitar.html">Reservas</a></li></ul>
+      </div>
+    </div>
+    <p class="ancho pie-legal">© 2026 SnapLab · Inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
+  </footer>
+</body>
+</html>

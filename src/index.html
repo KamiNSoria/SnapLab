@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SnapLab | Préstamo de equipos del laboratorio de software</title>
+  <title>SnapLab | Tu laboratorio de software para crear, competir y ganar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/inicio.css">
 </head>
@@ -12,246 +15,209 @@
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
     <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V2M8.5 2h7M7 16h10"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8"/></symbol>
-    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
     <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
     <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></symbol>
     <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
-    <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol>
-    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
-    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
-    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 16a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2ZM3 16a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2Z"/></symbol>
-    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-  </svg>
-  
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+    <symbol id="i-medal" viewBox="0 0 24 24"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2M13 12l5.88-9.8M8 7h8"/><circle cx="12" cy="17" r="5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.5-.7 1.5-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.8.7-1.5 1.5-1.5H16c3.3 0 6-2.7 6-6 0-4.9-4.5-9-10-9z"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+</svg>
 
-  <!-- Barra superior -->
   <div class="topbar">
     <div class="ancho topbar-contenido">
-      <a href="#"><svg class="icono" aria-hidden="true"><use href="#i-trophy"/></svg> ¿Preparando tu proyecto para concursos? Reserva tus equipos con anticipación →</a>
-      <span class="topbar-derecha">Préstamos gratuitos para estudiantes de software · Lab 204</span>
+      <span><svg class="icono" aria-hidden="true"></svg> Reserva tus equipos con anticipación</span>
+      <span class="topbar-derecha">Laboratorio de Software -316 </span>
     </div>
   </div>
 
-  <!-- Cabecera -->
   <header class="navbar">
     <div class="ancho navbar-contenido">
-      <a class="marca" href="index.html"><span class="marca-icono"><svg class="icono" aria-hidden="true"><use href="#i-flask"/></svg></span> SnapLab</a>
-      <form class="buscador" role="search" onsubmit="return false">
-        <svg class="icono" aria-hidden="true"><use href="#i-search"/></svg>
-        <input type="search" placeholder="Busca portátiles, tablets, kits LEGO Mindstorms, software…" aria-label="Buscar equipos">
-      </form>
-      <nav class="navbar-enlaces" aria-label="Cuenta">
-        <a href="mis-solicitudes.html"><svg class="icono" aria-hidden="true"><use href="#i-file"/></svg> Mis Solicitudes</a>
-        <a href="#"><svg class="icono" aria-hidden="true"><use href="#i-user"/></svg> Mi Cuenta</a>
-        <a href="login.html">Iniciar sesión</a>
+      <a class="marca" href="index.html"><svg class="icono" aria-hidden="true"><use href="#i-flask"/></svg> SnapLab</a>
+      <nav class="navbar-enlaces" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#proyectos">Concursos &amp; Proyectos</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="mis-solicitudes.html">Mis solicitudes</a>
+        <a class="pastilla-roja" href="#proyectos">Concursos</a>
+        <a class="btn btn-oscuro btn-chico" href="login.html">Iniciar sesión</a>
       </nav>
     </div>
   </header>
 
-  <!-- Navegación secundaria -->
-  <nav class="subnav" aria-label="Secciones">
-    <div class="ancho subnav-contenido">
-      <ul>
-        <li><a href="index.html" aria-current="page">Inicio</a></li>
-        <li><a href="#equipos">Catálogo de Equipos</a></li>
-        <li><a href="#">Proyectos de Alumnos</a></li>
-        <li><a href="#como-funciona">Cómo Funciona</a></li>
-        <li><a href="#">Normas del Lab</a></li>
-        <li><a href="#">Soporte</a></li>
-      </ul>
-      <a class="boton-rojo" href="#"><svg class="icono" aria-hidden="true"><use href="#i-trophy"/></svg> Concursos</a>
-    </div>
-  </nav>
-
-  <main class="ancho">
-
-    <!-- Hero -->
+  <main>
     <section class="hero-inicio">
-      <div class="hero-texto">
-        <p class="hero-sobre">Laboratorio de Software · Universidad</p>
-        <h1>Construye tu próxima gran idea.</h1>
-        <p class="hero-descripcion">Te prestamos portátiles, tablets y kits LEGO Mindstorms para tus clases, tesis, hackathons y proyectos de innovación.</p>
-        <div class="hero-botones">
-          <a class="btn btn-blanco" href="#equipos">Explorar equipos →</a>
-          <a class="btn btn-contorno" href="#como-funciona">Ver requisitos</a>
+      <div class="ancho hero-contenido">
+        <div class="hero-texto">
+          <h1>Tu próxima idea merece salir del aula</h1>
+          <p class="hero-descripcion">Aprovecha lo que tienes a tu alcance para probar ideas sin límites, dar el salto a concursos y lanzar proyectos de los que te sientas orgulloso</p>
+          <form class="buscador buscador-hero" role="search" onsubmit="return false">
+            <svg class="icono" aria-hidden="true"><use href="#i-search"/></svg>
+            <input type="search" placeholder="Buscar equipos disponibles" aria-label="Buscar equipos">
+          </form>
+          <div class="hero-botones">
+            <a class="btn btn-rojo" href="solicitar.html">Solicitar equipo</a>
+            <a class="btn btn-oscuro" href="#catalogo">Ver catálogo de equipos</a>
+          </div>
         </div>
-        <ul class="hero-chips">
-          <li><svg class="icono" aria-hidden="true"><use href="#i-code"/></svg> VS Code &amp; Docker preinstalados</li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-bot"/></svg> Kits LEGO Mindstorms</li>
-          <li><svg class="icono" aria-hidden="true"><use href="#i-tablet"/></svg> Tablets de testing</li>
-        </ul>
-      </div>
-      <div class="hero-visual">
-        <figure class="tarjeta-foto tf-portatil">
-          <div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-laptop"/></svg><img src="img/hero-portatil.jpg" alt="Estudiante programando en un portátil" onerror="this.remove()"></div>
-          <figcaption><strong>Portátil 01</strong> · Listo para tu proyecto</figcaption>
-        </figure>
-        <figure class="tarjeta-foto tf-mindstorms">
-          <div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-bot"/></svg><img src="img/hero-mindstorms.jpg" alt="Robot LEGO Mindstorms sobre una pista" onerror="this.remove()"></div>
-          <figcaption><strong>Mindstorms 02</strong> · Listo para concursos</figcaption>
-        </figure>
-        <figure class="tarjeta-foto tf-tablet">
-          <div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-tablet"/></svg><img src="img/hero-tablet.jpg" alt="Persona probando una app en una tablet" onerror="this.remove()"></div>
-          <figcaption><strong>Tablet 01</strong> · Pruebas de Apps</figcaption>
-        </figure>
-        <div class="chip-ganadores"><svg class="icono" aria-hidden="true"><use href="#i-trophy"/></svg><span><strong>Ganadores</strong><br>Concurso de Innovación</span></div>
-      </div>
-      </section>
 
-    <!-- Categorías -->
-    <section class="categorias" aria-label="Categorías">
-      <a class="categoria" href="#equipos"><span><svg class="icono" aria-hidden="true"><use href="#i-laptop"/></svg></span>Portátiles</a>
-      <a class="categoria" href="#equipos"><span><svg class="icono" aria-hidden="true"><use href="#i-tablet"/></svg></span>Tablets</a>
-      <a class="categoria" href="#equipos"><span><svg class="icono" aria-hidden="true"><use href="#i-bot"/></svg></span>Robótica LEGO</a>
-      <a class="categoria" href="#equipos"><span><svg class="icono" aria-hidden="true"><use href="#i-cpu"/></svg></span>IoT &amp; Sensores</a>
-      <a class="categoria" href="#"><span><svg class="icono" aria-hidden="true"><use href="#i-trophy"/></svg></span>Para Concursos</a>
-      <a class="categoria" href="#equipos"><span><svg class="icono" aria-hidden="true"><use href="#i-grid"/></svg></span>Ver Todo</a>
-    </section>
-
-    <!-- Equipos disponibles -->
-    <section id="equipos" class="seccion">
-      <div class="seccion-cabecera">
-        <div>
-          <p class="seccion-sobre">Catálogo de equipos disponibles</p>
-          <h2>Equipos disponibles hoy</h2>
+        <div class="hero-visual">
+          <img class="recorte recorte-portatil" src="img/recorte-portatil.png" alt="Portátil del laboratorio">
+          <img class="recorte recorte-robot" src="img/recorte-robot.png" alt="Robot LEGO Mindstorms EV3">
+          <img class="recorte recorte-tablet" src="img/recorte-tablet.png" alt="Tablet del laboratorio">
+          <span class="etiqueta-foto etiqueta-tesis">Tesis</span>
+          <span class="etiqueta-foto etiqueta-concursos">Concursos</span>
+          <span class="etiqueta-foto etiqueta-proyectos">Proyectos</span>
         </div>
-        <a class="enlace-flecha" href="#equipos">Ver todo el catálogo →</a>
-      </div>
-
-      <div class="equipos">
-        <article class="equipo">
-          <div class="equipo-imagen"><div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-laptop"/></svg><img src="img/portatil-01.jpg" alt="Portátil 01" loading="lazy" onerror="this.remove()"></div></div>
-          <div class="equipo-cuerpo">
-            <h3>Portátil 01 · Dell Latitude</h3>
-            <p class="equipo-specs">VS Code · Git · Python · Node.js</p>
-            <span class="insignia insignia-disponible">Disponible</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
-          </div>
-        </article>
-
-        <article class="equipo">
-          <div class="equipo-imagen"><div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-laptop"/></svg><img src="img/portatil-02.jpg" alt="Portátil 02" loading="lazy" onerror="this.remove()"></div></div>
-          <div class="equipo-cuerpo">
-            <h3>Portátil 02 · ThinkPad</h3>
-            <p class="equipo-specs">Java · Android Studio · Docker</p>
-            <span class="insignia insignia-prestamo">En préstamo</span>
-            <a class="btn btn-borde" href="solicitar.html">Reservar horario →</a>
-          </div>
-        </article>
-
-        <article class="equipo">
-          <div class="equipo-imagen"><div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-tablet"/></svg><img src="img/tablet-01.jpg" alt="Tablet 01" loading="lazy" onerror="this.remove()"></div></div>
-          <div class="equipo-cuerpo">
-            <h3>Tablet 01 · Samsung Galaxy</h3>
-            <p class="equipo-specs">Android testing · Flutter · React Native</p>
-            <span class="insignia insignia-disponible">Disponible</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
-          </div>
-        </article>
-
-        <article class="equipo">
-          <div class="equipo-imagen"><div class="foto"><svg class="icono" aria-hidden="true"><use href="#i-bot"/></svg><img src="img/mindstorms-01.jpg" alt="Kit LEGO Mindstorms 01" loading="lazy" onerror="this.remove()"></div></div>
-          <div class="equipo-cuerpo">
-            <h3>Mindstorms 01 · Kit LEGO EV3</h3>
-            <p class="equipo-specs">Sensores · Motores · Python EV3</p>
-            <span class="insignia insignia-disponible">Disponible</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
-          </div>
-        </article>
       </div>
     </section>
 
-    <!-- Comparar y cómo funciona -->
-    <section class="doble">
-      <article class="panel panel-comparar">
-        <div>
-          <h3>Compara equipos</h3>
-          <p>Encuentra la máquina ideal para tu app, modelo de IA o prototipo robótico.</p>
-          <a class="btn btn-oscuro" href="#equipos">Comparar ahora →</a>
+    <section id="innovacion" class="ancho seccion seccion-valores">
+      <div class="valores-texto">
+        <p class="seccion-etiqueta">Ideas en acción</p>
+        <h2>Explora. Crea. Compite.</h2>
+        <div class="valores">
+          <article class="valor"><span class="valor-icono"><svg class="icono" aria-hidden="true"><use href="#i-bulb"/></svg></span><h3>Innovación</h3><p>Ideas nuevas con tecnología al alcance de tu mano.</p></article>
+          <article class="valor"><span class="valor-icono"><svg class="icono" aria-hidden="true"><use href="#i-palette"/></svg></span><h3>Creatividad</h3><p>Prueba, diseña y vuelve a intentar sin límites.</p></article>
+          <article class="valor"><span class="valor-icono"><svg class="icono" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Tecnología</h3><p>Equipos modernos para robótica, realidad virtual y más.</p></article>
+          <article class="valor"><span class="valor-icono"><svg class="icono" aria-hidden="true"><use href="#i-users"/></svg></span><h3>Colaboración</h3><p>Trabaja en equipo y lleva tu proyecto a concursos.</p></article>
         </div>
-        <span class="panel-iconos" aria-hidden="true"><svg class="icono" aria-hidden="true"><use href="#i-laptop"/></svg><svg class="icono" aria-hidden="true"><use href="#i-tablet"/></svg></span>
-      </article>
-
-      <article id="como-funciona" class="panel">
-        <h3>¿Cómo funciona el préstamo?</h3>
-        <ol class="pasos">
-          <li>Elige tu equipo y software</li>
-          <li>Agenda las fechas de tu proyecto</li>
-          <li>Retíralo en el laboratorio</li>
-          <li>Crea, compite y entrega a tiempo</li>
+      </div>
+      <div class="valores-visual" aria-hidden="true">
+        <div class="circulo">
+          <img class="circulo-img circulo-tablet" src="img/recorte-tablet.png" alt="">
+          <img class="circulo-img circulo-robot" src="img/recorte-robot.png" alt="">
+        </div>
+        <div class="circulo-leyenda"><strong>Crea sin límites</strong><span>Idea · Prototipo · Concurso</span></div>
+      </div>
+    </section>
+    <section id="catalogo" class="ancho seccion">
+      <h2>Catálogo de equipos</h2>
+      <p class="seccion-sub">Algunos de los equipos disponibles para tu proyecto</p>
+      <div class="equipos equipos-3">
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/ipad.png" alt="iPad" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>Apple iPad</h3>
+            <p class="equipo-tipo">Tablet</p>
+            <p class="equipo-desc">Tablet Apple para pruebas de apps y diseño</p>
+            <div class="tags"><span class="tag">iPadOS</span><span class="tag">Pantalla táctil</span></div>
+            <span class="insignia insignia-disponible">Disponible · 10 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/recorte-robot.png" alt="LEGO Mindstorms EV3" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>LEGO Mindstorms EV3</h3>
+            <p class="equipo-tipo">Kit LEGO</p>
+            <p class="equipo-desc">Kit de robótica con ladrillo EV3, motores y sensores</p>
+            <div class="tags"><span class="tag">Robótica</span><span class="tag">EV3</span></div>
+            <span class="insignia insignia-disponible">Disponible · 8 unidades</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+        <article class="equipo">
+          <div class="equipo-imagen"><img src="img/kat-walk.png" alt="KAT Walk C2 Plus" loading="lazy"></div>
+          <div class="equipo-cuerpo">
+            <h3>KAT Walk C2 Plus</h3>
+            <p class="equipo-tipo">Realidad virtual</p>
+            <p class="equipo-desc">Caminadora omnidireccional para realidad virtual</p>
+            <div class="tags"><span class="tag">VR</span><span class="tag">Movimiento</span></div>
+            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+          </div>
+        </article>
+      </div>
+      <div class="ver-mas"><a class="btn btn-borde" href="catalogo.html">Ver más equipos →</a></div>
+    </section>
+    <section id="proyectos" class="ancho seccion">
+      <h2>Concursos y proyectos destacados</h2>
+      <p class="seccion-sub">Lo que los estudiantes han creado con los equipos del laboratorio</p>
+      <div class="proyectos">
+        <article class="proyecto">
+          <div class="proyecto-imagen "><img src="img/recorte-robot.png" alt="Rover de Rescate" loading="lazy"><span class="proyecto-tag">Concurso Nacional</span></div>
+          <div class="proyecto-cuerpo">
+            <h3>Rover de Rescate</h3>
+            <p>Desarrollado con LEGO Mindstorms EV3 por el equipo de robótica.</p>
+            <p class="proyecto-meta">Equipo de Robótica</p>
+            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
+          </div>
+        </article>
+        <article class="proyecto">
+          <div class="proyecto-imagen "><img src="img/ipad.png" alt="App de Campus Universitario" loading="lazy"><span class="proyecto-tag">Proyecto de Grado</span></div>
+          <div class="proyecto-cuerpo">
+            <h3>App de Campus Universitario</h3>
+            <p>Prototipada en iPad y tablet Samsung antes de su lanzamiento.</p>
+            <p class="proyecto-meta">Proyecto de Grado</p>
+            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
+          </div>
+        </article>
+        <article class="proyecto">
+          <div class="proyecto-imagen "><img src="img/volante-pedales.png" alt="Simulador de Conducción" loading="lazy"><span class="proyecto-tag">Videojuegos</span></div>
+          <div class="proyecto-cuerpo">
+            <h3>Simulador de Conducción</h3>
+            <p>Prototipo de videojuego probado con volante y pedales.</p>
+            <p class="proyecto-meta">Club de Videojuegos</p>
+            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="como-funciona" class="ancho seccion">
+      <h2>¿Cómo funciona el préstamo?</h2>
+      <p class="seccion-sub">Reserva equipos para tus ideas en 3 pasos rápidos</p>
+      <div class="camino">
+        <svg class="camino-trazo" viewBox="0 0 900 170" aria-hidden="true">
+          <defs>
+            <linearGradient id="estela" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#f44464" stop-opacity="0"/>
+              <stop offset="1" stop-color="#f44464" stop-opacity="0.55"/>
+            </linearGradient>
+          </defs>
+          <path id="ruta" d="M10 130 C 70 130, 90 70, 150 70 C 250 70, 330 130, 450 130 C 570 130, 650 60, 750 60 C 810 60, 850 40, 890 20" fill="none" stroke="#cbd5e1" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <g fill="#cbd5e1"><circle cx="60" cy="30" r="2"/><circle cx="330" cy="40" r="1.6"/><circle cx="600" cy="150" r="2"/><circle cx="830" cy="110" r="1.6"/><circle cx="250" cy="150" r="1.4"/></g>
+          <g class="parada"><circle cx="150" cy="70" r="20"/><text x="150" y="76" text-anchor="middle">1</text></g>
+          <g class="parada"><circle cx="450" cy="130" r="20"/><text x="450" y="136" text-anchor="middle">2</text></g>
+          <g class="parada"><circle cx="750" cy="60" r="20"/><text x="750" y="66" text-anchor="middle">3</text></g>
+          <g class="cohete-svg">
+            <circle class="cohete-fondo" r="19"/>
+            <g transform="rotate(45) scale(1.25) translate(-12 -12)" fill="none" stroke="#f44464" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+            </g>
+            <animateMotion dur="14s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#ruta"/></animateMotion>
+          </g>
+        </svg>
+        <ol class="camino-pasos">
+          <li><h3>1. Elige tu equipo</h3><p>Busca en el catálogo el equipo que necesitas</p></li>
+          <li><h3>2. Agenda tus días</h3><p>Selecciona la fecha y hora en el que lo necesites</p></li>
+          <li><h3>3. Retira y crea</h3><p>Recógelo en el laboratorio y desarrolla tu proyecto</p></li>
         </ol>
-      </article>
-    </section>
-
-    <!-- Concursos y proyectos -->
-    <section class="doble">
-      <article class="panel panel-oscuro">
-        <div>
-          <h3>Concursos y Hackathons 2026</h3>
-          <p>¿Vas a competir? Separa tu kit completo y equipamiento de software hoy.</p>
-          <a class="btn btn-rojo" href="#">Ver convocatorias →</a>
-        </div>
-        <span class="panel-iconos panel-iconos-claro" aria-hidden="true"><svg class="icono" aria-hidden="true"><use href="#i-trophy"/></svg></span>
-      </article>
-
-      <article class="panel panel-proyectos">
-        <div>
-          <h3>Proyectos creados aquí</h3>
-          <p>Conoce las aplicaciones, startups y prototipos que los estudiantes han creado con SnapLab.</p>
-          <a class="btn btn-oscuro" href="#">Explorar proyectos →</a>
-        </div>
-        <div class="foto foto-panel"><svg class="icono" aria-hidden="true"><use href="#i-users"/></svg><img src="img/proyectos.jpg" alt="Estudiantes trabajando en un proyecto" loading="lazy" onerror="this.remove()"></div>
-      </article>
+      </div>
     </section>
   </main>
 
-  <!-- Beneficios -->
-  <section class="beneficios">
-    <ul class="ancho">
-      <li><svg class="icono" aria-hidden="true"><use href="#i-card"/></svg> Préstamo gratuito</li>
-      <li><svg class="icono" aria-hidden="true"><use href="#i-headset"/></svg> Soporte técnico Lab</li>
-      <li><svg class="icono" aria-hidden="true"><use href="#i-wrench"/></svg> Equipos configurados</li>
-      <li><svg class="icono" aria-hidden="true"><use href="#i-clock"/></svg> Devolución rápida</li>
-    </ul>
-  </section>
-
-  <!-- Boletín -->
-  <section class="boletin">
-    <div class="ancho boletin-contenido">
-      <div>
-        <h3>Mantente informado</h3>
-        <p>Recibe avisos de nuevos equipos, concursos y hackathons</p>
-      </div>
-      <form class="boletin-form" onsubmit="return false">
-        <input type="email" placeholder="Escribe tu correo" aria-label="Correo electrónico">
-        <button class="btn btn-oscuro" type="submit">Suscribirse</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Pie -->
   <footer class="pie-inicio">
     <div class="ancho pie-columnas">
       <div>
-        <h4>SnapLab</h4>
-        <p>Préstamo de equipos más simple para la ingeniería de software.</p>
+        <h4>SnapLab · Laboratorio de Software</h4>
+        <p>Edificio B, Aula 204<br>Lun-Vie: 06:00 - 18:00</p>
       </div>
       <div>
-        <h4>Catálogo</h4>
-        <ul><li><a href="#equipos">Portátiles</a></li><li><a href="#equipos">Tablets</a></li><li><a href="#equipos">Kits LEGO</a></li><li><a href="#equipos">IoT</a></li></ul>
+        <h4>Préstamos</h4>
+        <ul><li><a href="#catalogo">Laptops</a></li><li><a href="#catalogo">Tablets</a></li><li><a href="#catalogo">Kits LEGO</a></li><li><a href="#">Normas</a></li></ul>
       </div>
       <div>
-        <h4>Soporte</h4>
-        <ul><li><a href="#">Ayuda</a></li><li><a href="#">Horarios Lab</a></li><li><a href="#">Normas</a></li><li><a href="#">Reservas</a></li></ul>
+        <h4>Iniciativas</h4>
+        <ul><li><a href="#proyectos">Hackathons</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#proyectos">Concursos</a></li></ul>
       </div>
       <div>
-        <h4>Nosotros</h4>
-        <ul><li><a href="#">Laboratorio de Software</a></li><li><a href="#">Concursos</a></li><li><a href="#">Eventos</a></li></ul>
+        <h4>Contacto</h4>
+        <ul><li><a href="#">Soporte</a></li><li><a href="solicitar.html">Reservas</a></li></ul>
       </div>
     </div>
     <p class="ancho pie-legal">© 2026 SnapLab · Inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
