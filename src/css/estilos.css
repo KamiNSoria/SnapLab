@@ -91,3 +91,50 @@ body {
   .cabecera { flex-direction: column; align-items: flex-start; }
   .intro h1 { font-size: 1.5rem; }
 }
+
+/* Banner de bienvenida */
+.banner-bienvenida {
+  position: relative;
+  overflow: hidden;
+  padding: 2.5rem 2rem;
+  margin-bottom: 2rem;
+  color: #fff;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(79, 70, 229, 0.28);
+}
+.banner-bienvenida::before,
+.banner-bienvenida::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+.banner-bienvenida::before { width: 260px; height: 260px; top: -90px; right: -60px; }
+.banner-bienvenida::after { width: 160px; height: 160px; bottom: -70px; right: 140px; }
+.banner-texto { position: relative; max-width: 620px; }
+.banner-etiqueta {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+.banner-bienvenida h1 { font-size: 2.3rem; line-height: 1.2; margin-bottom: 0.6rem; }
+.banner-bienvenida p { font-size: 1.05rem; opacity: 0.95; }
+.banner-acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 1rem; }
+.boton-claro { background: #fff; color: var(--color-primario); font-weight: 600; }
+.boton-claro:hover { background: #eef0ff; }
+.boton-contorno { background: transparent; color: #fff; border: 1.5px solid #fff; }
+.boton-contorno:hover { background: rgba(255, 255, 255, 0.15); }
+.banner-bienvenida .banner-nota { font-size: 0.85rem; opacity: 0.8; }
+.intro h2 { font-size: 1.5rem; }
+
+@media (max-width: 600px) {
+  .banner-bienvenida { padding: 1.75rem 1.25rem; }
+  .banner-bienvenida h1 { font-size: 1.7rem; }
+}
