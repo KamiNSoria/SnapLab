@@ -3,83 +3,234 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SnapLab | Catálogo de equipos</title>
+  <title>SnapLab | Préstamo de equipos del laboratorio de software</title>
   <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/inicio.css">
 </head>
-<body>
-  <header class="cabecera">
-    <a class="logo" href="index.html">SnapLab</a>
-    <nav class="menu" aria-label="Navegación principal">
-      <a href="index.html" aria-current="page">Catálogo</a>
-      <a href="mis-solicitudes.html">Mis solicitudes</a>
-      <a class="boton" href="login.html">Iniciar sesión</a>
-    </nav>
+<body class="pagina-inicio">
+
+  <!-- Barra superior -->
+  <div class="topbar">
+    <div class="ancho topbar-contenido">
+      <a href="#">🏆 ¿Preparando tu proyecto para concursos? Reserva tus equipos con anticipación →</a>
+      <span class="topbar-derecha">Préstamos gratuitos para estudiantes de software · Lab 204</span>
+    </div>
+  </div>
+
+  <!-- Cabecera -->
+  <header class="navbar">
+    <div class="ancho navbar-contenido">
+      <a class="marca" href="index.html"><span class="marca-icono">⚗</span> SnapLab</a>
+      <form class="buscador" role="search" onsubmit="return false">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" placeholder="Busca portátiles, tablets, kits LEGO Mindstorms, software…" aria-label="Buscar equipos">
+      </form>
+      <nav class="navbar-enlaces" aria-label="Cuenta">
+        <a href="mis-solicitudes.html">📄 Mis Solicitudes</a>
+        <a href="#">👤 Mi Cuenta</a>
+        <a href="login.html">Iniciar sesión</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="contenedor">
-    <section class="banner-bienvenida">
-      <div class="banner-texto">
-        <span class="banner-etiqueta">Laboratorio de Software</span>
-        <h1>¡Bienvenido a SnapLab!</h1>
-        <p>Reserva en pocos clics los equipos que necesitas para tu clase: computadores, tablets y kits LEGO Mindstorms. Elige el equipo, escoge tu horario y listo.</p>
-        <div class="banner-acciones">
-          <a class="boton boton-claro" href="#catalogo">Ver equipos</a>
-          <a class="boton boton-contorno" href="solicitar.html">Hacer una reserva</a>
+  <!-- Navegación secundaria -->
+  <nav class="subnav" aria-label="Secciones">
+    <div class="ancho subnav-contenido">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="#equipos">Catálogo de Equipos</a></li>
+        <li><a href="#">Proyectos de Alumnos</a></li>
+        <li><a href="#como-funciona">Cómo Funciona</a></li>
+        <li><a href="#">Normas del Lab</a></li>
+        <li><a href="#">Soporte</a></li>
+      </ul>
+      <a class="boton-rojo" href="#">🏆 Concursos</a>
+    </div>
+  </nav>
+
+  <main class="ancho">
+
+    <!-- Hero -->
+    <section class="hero-inicio">
+      <div class="hero-texto">
+        <p class="hero-sobre">Laboratorio de Software · Universidad</p>
+        <h1>Construye tu próxima gran idea.</h1>
+        <p class="hero-descripcion">Te prestamos portátiles, tablets y kits LEGO Mindstorms para tus clases, tesis, hackathons y proyectos de innovación.</p>
+        <div class="hero-botones">
+          <a class="btn btn-blanco" href="#equipos">Explorar equipos →</a>
+          <a class="btn btn-contorno" href="#como-funciona">Ver requisitos</a>
         </div>
-        <p class="banner-nota">Por ahora SnapLab solo gestiona los equipos del laboratorio de software.</p>
+        <ul class="hero-chips">
+          <li>💻 VS Code &amp; Docker preinstalados</li>
+          <li>🤖 Kits LEGO Mindstorms</li>
+          <li>📱 Tablets de testing</li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="etiqueta-flotante etiqueta-verde">Portátil 01 · Disponible</span>
+        <div class="hero-pantalla">
+          <span class="punto rojo"></span><span class="punto amarillo"></span><span class="punto verde"></span>
+          <pre>const lab = "SnapLab";
+reservar(equipo, fecha);
+// ¡listo para construir!</pre>
+        </div>
+        <span class="hero-robot">🤖</span>
+        <span class="etiqueta-flotante etiqueta-blanca">Mindstorms 01 · Listo para competir</span>
       </div>
     </section>
 
-    <section class="intro" id="catalogo">
-      <h2>Catálogo de equipos</h2>
-      <p>Consulta qué equipos del laboratorio están disponibles y solicita tu préstamo.</p>
+    <!-- Categorías -->
+    <section class="categorias" aria-label="Categorías">
+      <a class="categoria" href="#equipos"><span>💻</span>Portátiles</a>
+      <a class="categoria" href="#equipos"><span>📱</span>Tablets</a>
+      <a class="categoria" href="#equipos"><span>🤖</span>Robótica LEGO</a>
+      <a class="categoria" href="#equipos"><span>🔌</span>IoT &amp; Sensores</a>
+      <a class="categoria" href="#"><span>🏆</span>Para Concursos</a>
+      <a class="categoria" href="#equipos"><span>▦</span>Ver Todo</a>
     </section>
 
-    <section class="rejilla" aria-label="Lista de equipos">
-      <article class="tarjeta">
-        <span class="etiqueta">Computador</span>
-        <h2>Portátil 01</h2>
-        <p>Portátil con VS Code y Git instalados.</p>
-        <span class="estado disponible">Disponible</span>
-        <button class="boton" type="button">Solicitar</button>
+    <!-- Equipos disponibles -->
+    <section id="equipos" class="seccion">
+      <div class="seccion-cabecera">
+        <div>
+          <p class="seccion-sobre">Catálogo de equipos disponibles</p>
+          <h2>Equipos disponibles hoy</h2>
+        </div>
+        <a class="enlace-flecha" href="#equipos">Ver todo el catálogo →</a>
+      </div>
+
+      <div class="equipos">
+        <article class="equipo">
+          <div class="equipo-imagen">💻</div>
+          <div class="equipo-cuerpo">
+            <h3>Portátil 01 · Dell Latitude</h3>
+            <p class="equipo-specs">VS Code · Git · Python · Node.js</p>
+            <span class="insignia insignia-disponible">Disponible</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
+          </div>
+        </article>
+
+        <article class="equipo">
+          <div class="equipo-imagen">💻</div>
+          <div class="equipo-cuerpo">
+            <h3>Portátil 02 · ThinkPad</h3>
+            <p class="equipo-specs">Java · Android Studio · Docker</p>
+            <span class="insignia insignia-prestamo">En préstamo</span>
+            <a class="btn btn-borde" href="solicitar.html">Reservar horario →</a>
+          </div>
+        </article>
+
+        <article class="equipo">
+          <div class="equipo-imagen">📱</div>
+          <div class="equipo-cuerpo">
+            <h3>Tablet 01 · Samsung Galaxy</h3>
+            <p class="equipo-specs">Android testing · Flutter · React Native</p>
+            <span class="insignia insignia-disponible">Disponible</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
+          </div>
+        </article>
+
+        <article class="equipo">
+          <div class="equipo-imagen">🤖</div>
+          <div class="equipo-cuerpo">
+            <h3>Mindstorms 01 · Kit LEGO EV3</h3>
+            <p class="equipo-specs">Sensores · Motores · Python EV3</p>
+            <span class="insignia insignia-disponible">Disponible</span>
+            <a class="btn btn-oscuro" href="solicitar.html">Solicitar →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Comparar y cómo funciona -->
+    <section class="doble">
+      <article class="panel panel-comparar">
+        <div>
+          <h3>Compara equipos</h3>
+          <p>Encuentra la máquina ideal para tu app, modelo de IA o prototipo robótico.</p>
+          <a class="btn btn-oscuro" href="#equipos">Comparar ahora →</a>
+        </div>
+        <span class="panel-emoji" aria-hidden="true">💻📱</span>
       </article>
 
-      <article class="tarjeta">
-        <span class="etiqueta">Computador</span>
-        <h2>Portátil 02</h2>
-        <p>Portátil con entorno de Java y Python.</p>
-        <span class="estado prestamo">En préstamo</span>
-        <button class="boton" type="button" disabled>Solicitar</button>
+      <article id="como-funciona" class="panel">
+        <h3>¿Cómo funciona el préstamo?</h3>
+        <ol class="pasos">
+          <li>Elige tu equipo y software</li>
+          <li>Agenda las fechas de tu proyecto</li>
+          <li>Retíralo en el laboratorio</li>
+          <li>Crea, compite y entrega a tiempo</li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- Concursos y proyectos -->
+    <section class="doble">
+      <article class="panel panel-oscuro">
+        <div>
+          <h3>Concursos y Hackathons 2026</h3>
+          <p>¿Vas a competir? Separa tu kit completo y equipamiento de software hoy.</p>
+          <a class="btn btn-rojo" href="#">Ver convocatorias →</a>
+        </div>
+        <span class="panel-emoji" aria-hidden="true">🏆</span>
       </article>
 
-      <article class="tarjeta">
-        <span class="etiqueta">Tablet</span>
-        <h2>Tablet 01</h2>
-        <p>Tablet de 10 pulgadas para pruebas de apps.</p>
-        <span class="estado disponible">Disponible</span>
-        <button class="boton" type="button">Solicitar</button>
-      </article>
-
-      <article class="tarjeta">
-        <span class="etiqueta">Kit LEGO</span>
-        <h2>Mindstorms 01</h2>
-        <p>Kit LEGO Mindstorms con sensores y motores.</p>
-        <span class="estado mantenimiento">En mantenimiento</span>
-        <button class="boton" type="button" disabled>Solicitar</button>
-      </article>
-
-      <article class="tarjeta">
-        <span class="etiqueta">Kit LEGO</span>
-        <h2>Mindstorms 02</h2>
-        <p>Kit LEGO Mindstorms con sensores y motores.</p>
-        <span class="estado disponible">Disponible</span>
-        <button class="boton" type="button">Solicitar</button>
+      <article class="panel panel-proyectos">
+        <div>
+          <h3>Proyectos creados aquí</h3>
+          <p>Conoce las aplicaciones, startups y prototipos que los estudiantes han creado con SnapLab.</p>
+          <a class="btn btn-oscuro" href="#">Explorar proyectos →</a>
+        </div>
+        <span class="panel-emoji" aria-hidden="true">👩‍💻👨‍💻</span>
       </article>
     </section>
   </main>
 
-  <footer class="pie">
-    <p>SnapLab — inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
+  <!-- Beneficios -->
+  <section class="beneficios">
+    <ul class="ancho">
+      <li>💳 Préstamo gratuito</li>
+      <li>🎧 Soporte técnico Lab</li>
+      <li>🔧 Equipos configurados</li>
+      <li>⏱ Devolución rápida</li>
+    </ul>
+  </section>
+
+  <!-- Boletín -->
+  <section class="boletin">
+    <div class="ancho boletin-contenido">
+      <div>
+        <h3>Mantente informado</h3>
+        <p>Recibe avisos de nuevos equipos, concursos y hackathons</p>
+      </div>
+      <form class="boletin-form" onsubmit="return false">
+        <input type="email" placeholder="Escribe tu correo" aria-label="Correo electrónico">
+        <button class="btn btn-oscuro" type="submit">Suscribirse</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie -->
+  <footer class="pie-inicio">
+    <div class="ancho pie-columnas">
+      <div>
+        <h4>SnapLab</h4>
+        <p>Préstamo de equipos más simple para la ingeniería de software.</p>
+      </div>
+      <div>
+        <h4>Catálogo</h4>
+        <ul><li><a href="#equipos">Portátiles</a></li><li><a href="#equipos">Tablets</a></li><li><a href="#equipos">Kits LEGO</a></li><li><a href="#equipos">IoT</a></li></ul>
+      </div>
+      <div>
+        <h4>Soporte</h4>
+        <ul><li><a href="#">Ayuda</a></li><li><a href="#">Horarios Lab</a></li><li><a href="#">Normas</a></li><li><a href="#">Reservas</a></li></ul>
+      </div>
+      <div>
+        <h4>Nosotros</h4>
+        <ul><li><a href="#">Laboratorio de Software</a></li><li><a href="#">Concursos</a></li><li><a href="#">Eventos</a></li></ul>
+      </div>
+    </div>
+    <p class="ancho pie-legal">© 2026 SnapLab · Inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
   </footer>
 </body>
 </html>
