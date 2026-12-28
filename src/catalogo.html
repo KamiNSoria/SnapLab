@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/catalogo.css?v=3">
 </head>
 <body class="pagina-inicio">
 
@@ -43,7 +44,6 @@
         <a href="index.html#proyectos">Concursos &amp; Proyectos</a>
         <a href="index.html#como-funciona">Cómo funciona</a>
         <a href="mis-solicitudes.html">Mis solicitudes</a>
-        <a class="pastilla-roja" href="index.html#proyectos">Concursos</a>
         <a class="btn btn-oscuro btn-chico" href="login.html">Iniciar sesión</a>
       </nav>
     </div>
@@ -53,126 +53,152 @@
     <section class="ancho seccion pagina-catalogo">
       <a class="volver-inicio" href="index.html">← Volver al inicio</a>
       <h2>Catálogo de equipos</h2>
-      <p class="seccion-sub">10 tipos de equipo · 47 unidades</p>
-      <ul class="filtros" aria-label="Filtros">
-        <li><a class="filtro activo" href="catalogo.html">Todos</a></li>
-        <li><a class="filtro" href="catalogo.html">Tablets</a></li>
-        <li><a class="filtro" href="catalogo.html">Robótica &amp; Kits LEGO</a></li>
-        <li><a class="filtro" href="catalogo.html">Realidad virtual</a></li>
-        <li><a class="filtro" href="catalogo.html">Laptops gaming</a></li>
-        <li><a class="filtro" href="catalogo.html">Disponibles ahora</a></li>
-      </ul>
-      <div class="equipos">
-        <article class="equipo">
+      <p class="seccion-sub" id="resumen">10 tipos de equipo · 47 unidades</p>
+
+      <div class="catalogo-layout">
+        <aside class="filtros-panel" id="filtros-panel" aria-label="Filtros del catálogo">
+          <div class="filtros-cabecera"><h3>Filtros</h3><button type="button" class="enlace-limpiar" id="limpiar">Limpiar filtros</button></div>
+          <div class="buscador-catalogo"><label for="buscar" class="solo-lectores">Buscar equipo</label><svg class="icono" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="buscar" placeholder="Buscar equipo..." autocomplete="off"></div>
+          <fieldset class="filtro-grupo"><legend>Tipo de equipo</legend><label class="opcion"><input type="checkbox" name="tipo" value="Computador gaming"><span>Computador gaming</span><small data-conteo="tipo:Computador gaming">3</small></label><label class="opcion"><input type="checkbox" name="tipo" value="Kit LEGO"><span>Kit LEGO</span><small data-conteo="tipo:Kit LEGO">2</small></label><label class="opcion"><input type="checkbox" name="tipo" value="Neurotecnología"><span>Neurotecnología</span><small data-conteo="tipo:Neurotecnología">1</small></label><label class="opcion"><input type="checkbox" name="tipo" value="Realidad virtual"><span>Realidad virtual</span><small data-conteo="tipo:Realidad virtual">1</small></label><label class="opcion"><input type="checkbox" name="tipo" value="Tablet"><span>Tablet</span><small data-conteo="tipo:Tablet">2</small></label><label class="opcion"><input type="checkbox" name="tipo" value="Videojuegos"><span>Videojuegos</span><small data-conteo="tipo:Videojuegos">1</small></label></fieldset>
+          <fieldset class="filtro-grupo"><legend>Disponibilidad</legend><label class="opcion"><input type="checkbox" name="disp" value="Disponible"><span>Disponible</span><small data-conteo="disp:Disponible">0</small></label><label class="opcion"><input type="checkbox" name="disp" value="Pocas unidades"><span>Pocas unidades</span><small data-conteo="disp:Pocas unidades">0</small></label><label class="opcion"><input type="checkbox" name="disp" value="Sin unidades"><span>Sin unidades</span><small data-conteo="disp:Sin unidades">0</small></label></fieldset>
+          <fieldset class="filtro-grupo"><legend>Uso</legend><label class="opcion"><input type="checkbox" name="uso" value="Desarrollo y pruebas"><span>Desarrollo y pruebas</span><small data-conteo="uso:Desarrollo y pruebas">2</small></label><label class="opcion"><input type="checkbox" name="uso" value="Investigación"><span>Investigación</span><small data-conteo="uso:Investigación">1</small></label><label class="opcion"><input type="checkbox" name="uso" value="Realidad virtual"><span>Realidad virtual</span><small data-conteo="uso:Realidad virtual">1</small></label><label class="opcion"><input type="checkbox" name="uso" value="Robótica"><span>Robótica</span><small data-conteo="uso:Robótica">2</small></label><label class="opcion"><input type="checkbox" name="uso" value="Simulación"><span>Simulación</span><small data-conteo="uso:Simulación">4</small></label></fieldset>
+        </aside>
+        <div class="catalogo-resultados">
+          <div class="catalogo-barra">
+            <button type="button" class="btn btn-borde btn-pequeno" id="abrir-filtros" aria-controls="filtros-panel" aria-expanded="false">Filtros</button>
+            <p class="catalogo-conteo" id="conteo" aria-live="polite"></p>
+            <label class="catalogo-orden">Ordenar por
+              <select id="orden"><option value="nombre">Nombre (A-Z)</option><option value="mas">Más unidades</option><option value="menos">Menos unidades</option></select>
+            </label>
+          </div>
+          <div class="equipos" id="equipos">
+        <article class="equipo" data-nombre="Apple iPad" data-tipo="Tablet" data-uso="Desarrollo y pruebas" data-unidades="10">
           <div class="equipo-imagen"><img src="img/ipad.png" alt="iPad" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Apple iPad</h3>
             <p class="equipo-tipo">Tablet</p>
             <p class="equipo-desc">Tablet Apple para pruebas de apps y diseño</p>
             <div class="tags"><span class="tag">iPadOS</span><span class="tag">Pantalla táctil</span></div>
-            <span class="insignia insignia-disponible">Disponible · 10 unidades</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Apple%20iPad">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Tablet Samsung Galaxy Tab" data-tipo="Tablet" data-uso="Desarrollo y pruebas" data-unidades="12">
           <div class="equipo-imagen"><img src="img/recorte-tablet.png" alt="Tablet Samsung" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Tablet Samsung Galaxy Tab</h3>
             <p class="equipo-tipo">Tablet</p>
             <p class="equipo-desc">Tablet Android para desarrollo y pruebas</p>
             <div class="tags"><span class="tag">Android</span><span class="tag">Pantalla táctil</span></div>
-            <span class="insignia insignia-disponible">Disponible · 12 unidades</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Tablet%20Samsung%20Galaxy%20Tab">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="LEGO Mindstorms Robot Inventor" data-tipo="Kit LEGO" data-uso="Robótica" data-unidades="10">
           <div class="equipo-imagen"><img src="img/robot-inventor.png" alt="LEGO Mindstorms Robot Inventor" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>LEGO Mindstorms Robot Inventor</h3>
             <p class="equipo-tipo">Kit LEGO</p>
             <p class="equipo-desc">Kit de robótica con hub, motores y sensores</p>
             <div class="tags"><span class="tag">Robótica</span><span class="tag">Bluetooth</span></div>
-            <span class="insignia insignia-disponible">Disponible · 10 unidades</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=LEGO%20Mindstorms%20Robot%20Inventor">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="LEGO Mindstorms EV3" data-tipo="Kit LEGO" data-uso="Robótica" data-unidades="8">
           <div class="equipo-imagen"><img src="img/recorte-robot.png" alt="LEGO Mindstorms EV3" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>LEGO Mindstorms EV3</h3>
             <p class="equipo-tipo">Kit LEGO</p>
             <p class="equipo-desc">Kit de robótica con ladrillo EV3, motores y sensores</p>
             <div class="tags"><span class="tag">Robótica</span><span class="tag">EV3</span></div>
-            <span class="insignia insignia-disponible">Disponible · 8 unidades</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=LEGO%20Mindstorms%20EV3">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="KAT Walk C2 Plus" data-tipo="Realidad virtual" data-uso="Realidad virtual" data-unidades="1">
           <div class="equipo-imagen"><img src="img/kat-walk.png" alt="KAT Walk C2 Plus" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>KAT Walk C2 Plus</h3>
             <p class="equipo-tipo">Realidad virtual</p>
             <p class="equipo-desc">Caminadora omnidireccional para realidad virtual</p>
             <div class="tags"><span class="tag">VR</span><span class="tag">Movimiento</span></div>
-            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=KAT%20Walk%20C2%20Plus">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Emotiv EPOC" data-tipo="Neurotecnología" data-uso="Investigación" data-unidades="1">
           <div class="equipo-imagen"><img src="img/emotiv-epoc.png" alt="Emotiv EPOC" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Emotiv EPOC</h3>
             <p class="equipo-tipo">Neurotecnología</p>
             <p class="equipo-desc">Diadema de electroencefalografía inalámbrica</p>
             <div class="tags"><span class="tag">EEG</span><span class="tag">Inalámbrico</span></div>
-            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Emotiv%20EPOC">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Volante con pedales" data-tipo="Videojuegos" data-uso="Simulación" data-unidades="2">
           <div class="equipo-imagen"><img src="img/volante-pedales.png" alt="Volante con pedales" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Volante con pedales</h3>
             <p class="equipo-tipo">Videojuegos</p>
             <p class="equipo-desc">Volante con pedales para simuladores de conducción</p>
             <div class="tags"><span class="tag">Simulación</span><span class="tag">Pedales</span></div>
-            <span class="insignia insignia-disponible">Disponible · 2 unidades</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Volante%20con%20pedales">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Laptop gaming HP Victus" data-tipo="Computador gaming" data-uso="Simulación" data-unidades="1">
           <div class="equipo-imagen"><img src="img/laptop-gaming-1.png" alt="Laptop gaming HP Victus" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Laptop gaming HP Victus</h3>
             <p class="equipo-tipo">Computador gaming</p>
             <p class="equipo-desc">Laptop de alto rendimiento para juegos y simulación</p>
             <div class="tags"><span class="tag">Gaming</span><span class="tag">Windows</span></div>
-            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Laptop%20gaming%20HP%20Victus">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Laptop gaming Samsung Odyssey" data-tipo="Computador gaming" data-uso="Simulación" data-unidades="1">
           <div class="equipo-imagen"><img src="img/laptop-gaming-2.png" alt="Laptop gaming Samsung Odyssey" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Laptop gaming Samsung Odyssey</h3>
             <p class="equipo-tipo">Computador gaming</p>
             <p class="equipo-desc">Laptop de alto rendimiento con teclado retroiluminado</p>
             <div class="tags"><span class="tag">Gaming</span><span class="tag">Windows</span></div>
-            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Laptop%20gaming%20Samsung%20Odyssey">Solicitar equipo →</a>
           </div>
         </article>
-        <article class="equipo">
+<article class="equipo" data-nombre="Laptop gaming AVA Direct" data-tipo="Computador gaming" data-uso="Simulación" data-unidades="1">
           <div class="equipo-imagen"><img src="img/laptop-gaming-3.png" alt="Laptop gaming AVA" loading="lazy"></div>
           <div class="equipo-cuerpo">
             <h3>Laptop gaming AVA Direct</h3>
             <p class="equipo-tipo">Computador gaming</p>
             <p class="equipo-desc">Laptop de 17 pulgadas con teclado RGB</p>
             <div class="tags"><span class="tag">Gaming</span><span class="tag">RGB</span></div>
-            <span class="insignia insignia-disponible">Disponible · 1 unidad</span>
-            <a class="btn btn-oscuro" href="solicitar.html">Solicitar equipo →</a>
+            <span class="insignia insignia-disponible"></span>
+            <div class="stock" aria-hidden="true"><span></span></div>
+            <a class="btn btn-oscuro" href="solicitar.html?equipo=Laptop%20gaming%20AVA%20Direct">Solicitar equipo →</a>
           </div>
         </article>
+          </div>
+          <div class="sin-resultados" id="sin-resultados" hidden>
+            <h3>No encontramos equipos con esos filtros</h3>
+            <p>Prueba quitando alguno o limpiando la búsqueda.</p>
+            <button type="button" class="btn btn-oscuro btn-pequeno" id="limpiar-2">Limpiar filtros</button>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -198,5 +224,12 @@
     </div>
     <p class="ancho pie-legal">© 2026 SnapLab · Inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
   </footer>
+  <dialog class="detalle" id="detalle-equipo">
+    <button type="button" class="detalle-x" aria-label="Cerrar">&times;</button>
+    <div class="detalle-cuerpo"></div>
+  </dialog>
+
+  <script src="js/catalogo.js?v=3"></script>
+  <script src="js/detalle-equipo.js?v=3"></script>
 </body>
 </html>

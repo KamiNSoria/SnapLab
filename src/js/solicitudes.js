@@ -216,6 +216,11 @@
     document.addEventListener('click', function (e) { if (!caja.contains(e.target)) { cerrar(); } });
 
     pintarBoton('');
+    caja.seleccionar = function (nombre) {
+      if (!INVENTARIO[nombre]) { return; }
+      valor.value = nombre;
+      pintarBoton(nombre);
+    };
     caja.appendChild(valor);
     caja.appendChild(boton);
     caja.appendChild(lista);
@@ -601,6 +606,9 @@
   activarReloj(el('horaDevolucion'));
 
   crearFila();
+  // Si vienes del catálogo (solicitar.html?equipo=...), el equipo ya queda elegido
+  var elegido = new URLSearchParams(window.location.search).get('equipo');
+  if (elegido) { detalle.querySelector('.selector-equipo').seleccionar(elegido); }
   mostrarPaso(1);
   pintarVista();
 })();
