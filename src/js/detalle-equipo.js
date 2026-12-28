@@ -10,62 +10,52 @@
     'Apple iPad': {
       descripcion: 'Tablet para probar interfaces y aplicaciones móviles, tomar apuntes de diseño y presentar prototipos en clase.',
       specs: ['Pantalla táctil', 'Sistema iPadOS', 'Cámaras y sensores de movimiento', 'Se entrega con cargador'],
-      manual: ['Revisa que la batería esté cargada al recibirlo.', 'No inicies sesión con cuentas personales.', 'Cierra sesión y borra tus archivos antes de devolverlo.', 'Devuélvelo con la pantalla limpia y el cargador.'],
-      proyectos: [{ nombre: 'App de Campus Universitario', tipo: 'Proyecto de grado' }]
+      manual: ['Revisa que la batería esté cargada al recibirlo.', 'No inicies sesión con cuentas personales.', 'Cierra sesión y borra tus archivos antes de devolverlo.', 'Devuélvelo con la pantalla limpia y el cargador.']
     },
     'Tablet Samsung Galaxy Tab': {
       descripcion: 'Tablet Android para desarrollo y pruebas de aplicaciones en un dispositivo real.',
       specs: ['Pantalla táctil', 'Sistema Android', 'Conexión Wi-Fi', 'Se entrega con cargador'],
-      manual: ['Verifica la carga y el estado de la pantalla al recibirla.', 'Instala solo las aplicaciones de tu proyecto.', 'Desinstala tus aplicaciones y cierra sesión al terminar.', 'Devuélvela con el cargador y sin protectores dañados.'],
-      proyectos: [{ nombre: 'App de Campus Universitario', tipo: 'Proyecto de grado' }]
+      manual: ['Verifica la carga y el estado de la pantalla al recibirla.', 'Instala solo las aplicaciones de tu proyecto.', 'Desinstala tus aplicaciones y cierra sesión al terminar.', 'Devuélvela con el cargador y sin protectores dañados.']
     },
     'LEGO Mindstorms Robot Inventor': {
       descripcion: 'Kit de robótica con hub programable, motores y sensores para construir y programar robots por bloques.',
       specs: ['Hub programable con Bluetooth', 'Motores y sensores de color y distancia', 'Piezas para construir varios robots', 'Caja organizadora'],
-      manual: ['Cuenta las piezas contra la lista de la caja al recibirlo.', 'Carga el hub antes de usarlo.', 'Desarma el robot al terminar y ordena las piezas por compartimento.', 'Reporta cualquier pieza perdida o sensor dañado.'],
-      proyectos: [{ nombre: 'Brazo clasificador de piezas', tipo: 'Equipo de robótica' }]
+      manual: ['Cuenta las piezas contra la lista de la caja al recibirlo.', 'Carga el hub antes de usarlo.', 'Desarma el robot al terminar y ordena las piezas por compartimento.', 'Reporta cualquier pieza perdida o sensor dañado.']
     },
     'LEGO Mindstorms EV3': {
       descripcion: 'Kit de robótica con ladrillo EV3, motores y sensores, ideal para competencias de robots y prácticas de programación.',
       specs: ['Ladrillo programable EV3', 'Motores grandes y medianos', 'Sensores de tacto, color, ultrasonido y giroscopio', 'Contenido del kit puede variar'],
-      manual: ['Revisa que estén todos los cables y sensores del kit.', 'Coloca baterías cargadas antes de cada práctica.', 'Guarda tu programa con tu nombre y bórralo al terminar.', 'Desarma y ordena las piezas antes de devolverlo.'],
-      proyectos: [{ nombre: 'Rover de Rescate', tipo: 'Concurso nacional' }]
+      manual: ['Revisa que estén todos los cables y sensores del kit.', 'Coloca baterías cargadas antes de cada práctica.', 'Guarda tu programa con tu nombre y bórralo al terminar.', 'Desarma y ordena las piezas antes de devolverlo.']
     },
     'KAT Walk C2 Plus': {
       descripcion: 'Caminadora omnidireccional para realidad virtual: permite caminar y correr dentro de un entorno virtual sin salir del lugar.',
       specs: ['Plataforma omnidireccional', 'Arnés de seguridad', 'Calzado deslizante', 'Uso supervisado por el ayudante'],
-      manual: ['Solo se usa con el ayudante presente.', 'Ajusta el arnés y el calzado antes de subir.', 'Máximo 15 minutos seguidos para evitar mareos.', 'Si te sientes mal, detén la actividad de inmediato.'],
-      proyectos: [{ nombre: 'Recorrido virtual del campus', tipo: 'Proyecto de realidad virtual' }]
+      manual: ['Solo se usa con el ayudante presente.', 'Ajusta el arnés y el calzado antes de subir.', 'Máximo 15 minutos seguidos para evitar mareos.', 'Si te sientes mal, detén la actividad de inmediato.']
     },
     'Emotiv EPOC': {
       descripcion: 'Diadema inalámbrica de electroencefalografía para estudiar la actividad cerebral en proyectos de investigación e interacción.',
       specs: ['Sensores de electroencefalografía', 'Conexión inalámbrica', 'Estuche de transporte', 'Uso supervisado por el ayudante'],
-      manual: ['Humedece los sensores según las indicaciones del ayudante.', 'Colócala sin forzar y verifica la calidad de la señal.', 'Limpia y seca los sensores al terminar.', 'Guárdala en su estuche.'],
-      proyectos: [{ nombre: 'Control de un robot con señales cerebrales', tipo: 'Proyecto de investigación' }]
+      manual: ['Humedece los sensores según las indicaciones del ayudante.', 'Colócala sin forzar y verifica la calidad de la señal.', 'Limpia y seca los sensores al terminar.', 'Guárdala en su estuche.']
     },
     'Volante con pedales': {
       descripcion: 'Volante con pedales para simuladores de conducción y prototipos de videojuegos.',
       specs: ['Volante con retroalimentación', 'Pedales de acelerador y freno', 'Conexión por cable', 'Soporte de fijación'],
-      manual: ['Fíjalo bien a la mesa o al soporte antes de usarlo.', 'Conecta los cables con el equipo apagado.', 'No fuerces el giro del volante.', 'Devuélvelo con todos sus cables y accesorios.'],
-      proyectos: [{ nombre: 'Simulador de Conducción', tipo: 'Club de videojuegos' }]
+      manual: ['Fíjalo bien a la mesa o al soporte antes de usarlo.', 'Conecta los cables con el equipo apagado.', 'No fuerces el giro del volante.', 'Devuélvelo con todos sus cables y accesorios.']
     },
     'Laptop gaming HP Victus': {
       descripcion: 'Laptop de alto rendimiento para juegos, simulación y pruebas que necesitan más potencia gráfica.',
       specs: ['Procesador y tarjeta gráfica de alto rendimiento', 'Sistema Windows', 'Se entrega con cargador'],
-      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.'],
-      proyectos: [{ nombre: 'Simulador de Conducción', tipo: 'Club de videojuegos' }]
+      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.']
     },
     'Laptop gaming Samsung Odyssey': {
       descripcion: 'Laptop de alto rendimiento con teclado retroiluminado para desarrollo de videojuegos y simulación.',
       specs: ['Procesador y tarjeta gráfica de alto rendimiento', 'Teclado retroiluminado', 'Sistema Windows', 'Se entrega con cargador'],
-      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.'],
-      proyectos: [{ nombre: 'Prototipo de videojuego de carreras', tipo: 'Club de videojuegos' }]
+      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.']
     },
     'Laptop gaming AVA Direct': {
       descripcion: 'Laptop de 17 pulgadas con teclado RGB, pensada para trabajar con pantalla grande en simulación y juegos.',
       specs: ['Pantalla de 17 pulgadas', 'Teclado RGB', 'Sistema Windows', 'Se entrega con cargador'],
-      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.'],
-      proyectos: [{ nombre: 'Prototipo de videojuego de carreras', tipo: 'Club de videojuegos' }]
+      manual: ['Conéctala siempre al cargador original.', 'No bloquees las rejillas de ventilación.', 'Guarda tus archivos en tu nube y bórralos del equipo al terminar.', 'Devuélvela limpia y con el cargador.']
     }
   };
 
@@ -119,12 +109,15 @@
     info.appendChild(seccion('Manual de uso', lista(d.manual, true)));
 
     var proy = el('div', 'detalle-proyectos');
-    d.proyectos.forEach(function (p) {
-      var c = el('div', 'detalle-proyecto');
+    var relacionados = window.proyectosDeEquipo ? window.proyectosDeEquipo(nombre) : [];
+    relacionados.forEach(function (p) {
+      var c = el('a', 'detalle-proyecto');
+      c.href = 'proyectos.html?id=' + p.id;
       c.appendChild(el('strong', '', p.nombre));
-      c.appendChild(el('span', '', p.tipo));
+      c.appendChild(el('span', '', p.categoria + ' · Ver proyecto →'));
       proy.appendChild(c);
     });
+    if (!relacionados.length) { proy.appendChild(el('p', 'detalle-vacio', 'Todavía no hay proyectos registrados con este equipo.')); }
     info.appendChild(seccion('Proyectos desarrollados con este equipo', proy));
 
     var pie = el('div', 'detalle-pie');
@@ -156,6 +149,13 @@
     var ficha = e.target.closest('.equipo');
     if (ficha) { abrir(ficha); }
   });
+
+  // catalogo.html?ver=Nombre abre directamente la ficha de ese equipo
+  var ver = new URLSearchParams(window.location.search).get('ver');
+  if (ver) {
+    var f = Array.prototype.filter.call(cont.querySelectorAll('.equipo'), function (x) { return x.dataset.nombre === ver; })[0];
+    if (f) { abrir(f); }
+  }
 
   dlg.querySelector('.detalle-x').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) { dlg.close(); } });
