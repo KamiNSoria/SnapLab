@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
   <link rel="stylesheet" href="css/inicio.css">
+  <link rel="stylesheet" href="css/proyectos.css">
 </head>
 <body class="pagina-inicio pagina-index">
 
@@ -40,7 +41,7 @@
       <a class="marca" href="index.html"><svg class="icono" aria-hidden="true"><use href="#i-flask"/></svg> SnapLab</a>
       <nav class="navbar-enlaces" aria-label="Principal">
         <a href="catalogo.html">Catálogo</a>
-        <a href="#proyectos">Concursos &amp; Proyectos</a>
+        <a href="proyectos.html">Concursos &amp; Proyectos</a>
         <a href="#como-funciona">Cómo funciona</a>
         <a href="mis-solicitudes.html">Mis solicitudes</a>
         <a class="btn btn-oscuro btn-chico" href="login.html">Iniciar sesión</a>
@@ -134,38 +135,11 @@
       </div>
       <div class="ver-mas"><a class="btn btn-borde" href="catalogo.html">Ver más equipos →</a></div>
     </section>
-    <section id="proyectos" class="ancho seccion">
+    <section id="proyectos" class="ancho seccion proyectos-inicio">
       <h2>Concursos y proyectos destacados</h2>
       <p class="seccion-sub">Lo que los estudiantes han creado con los equipos del laboratorio</p>
-      <div class="proyectos">
-        <article class="proyecto">
-          <div class="proyecto-imagen "><img src="img/recorte-robot.png" alt="Rover de Rescate" loading="lazy"><span class="proyecto-tag">Concurso Nacional</span></div>
-          <div class="proyecto-cuerpo">
-            <h3>Rover de Rescate</h3>
-            <p>Desarrollado con LEGO Mindstorms EV3 por el equipo de robótica.</p>
-            <p class="proyecto-meta">Equipo de Robótica</p>
-            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
-          </div>
-        </article>
-        <article class="proyecto">
-          <div class="proyecto-imagen "><img src="img/ipad.png" alt="App de Campus Universitario" loading="lazy"><span class="proyecto-tag">Proyecto de Grado</span></div>
-          <div class="proyecto-cuerpo">
-            <h3>App de Campus Universitario</h3>
-            <p>Prototipada en iPad y tablet Samsung antes de su lanzamiento.</p>
-            <p class="proyecto-meta">Proyecto de Grado</p>
-            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
-          </div>
-        </article>
-        <article class="proyecto">
-          <div class="proyecto-imagen "><img src="img/volante-pedales.png" alt="Simulador de Conducción" loading="lazy"><span class="proyecto-tag">Videojuegos</span></div>
-          <div class="proyecto-cuerpo">
-            <h3>Simulador de Conducción</h3>
-            <p>Prototipo de videojuego probado con volante y pedales.</p>
-            <p class="proyecto-meta">Club de Videojuegos</p>
-            <a class="proyecto-enlace" href="#proyectos">Ver proyecto →</a>
-          </div>
-        </article>
-      </div>
+      <div class="carrusel" data-max="5" data-destino="pagina" aria-label="Carrusel de proyectos"></div>
+      <div class="ver-mas"><a class="btn btn-borde" href="proyectos.html">Ver todos los proyectos →</a></div>
     </section>
     <section id="como-funciona" class="ancho seccion">
       <h2>¿Cómo funciona el préstamo?</h2>
@@ -221,5 +195,7 @@
     </div>
     <p class="ancho pie-legal">© 2026 SnapLab · Inspirado en el laboratorio de software de mi universidad. Datos ficticios.</p>
   </footer>
+  <script src="js/proyectos-data.js"></script>
+  <script src="js/carrusel-proyectos.js"></script>
 </body>
 </html>

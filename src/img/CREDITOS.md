@@ -16,3 +16,18 @@ Las licencias CC BY y CC BY-SA exigen dar crédito al autor, como en esta tabla.
 | laptop-gaming-1.png | HP Victus laptop.jpg | OhanaUnited | CC BY-SA 4.0 |
 | laptop-gaming-2.png | Samsung Notebook Odyssey 2017.jpg | Swallia23 | CC BY 2.0 |
 | laptop-gaming-3.png | AVANT-P870DMG-GAMING-LAPTOP.png | Nikitarama | CC BY-SA 4.0 |
+
+## Imágenes de proyectos (`img/proyectos/`)
+
+Fotos referenciales de Wikimedia Commons. Los proyectos que ilustran son ficticios.
+
+| Archivo | Obra original | Autor | Licencia |
+|---|---|---|---|
+| `rover.jpg` | Local students participate in FIRST® LEGO® League Regional Qualifier Tournament | U.S. Air Force photo / Holly Peterson | Dominio público |
+| `app-campus.jpg` | Hackathon Participant from ETH Zürich | Arthur Gamsa | CC BY 4.0 |
+| `brazo.jpg` | Robot Arm T56 | Jeremy Tarling | CC BY-SA 2.0 |
+| `cerebro.jpg` | Brain-computer interface experiment (recortada y con brillo ajustado) | Laurens R. Krol | CC BY 4.0 |
+| `simulador.jpg` | Rennsimulator Playseat Gamescom | dronepicr | CC BY 2.0 |
+| `carreras.jpg` | E3 2011 - Playseat racing seats | The Conmunity - Pop Culture Geek from Los Angeles | CC BY 2.0 |
+| `realidad-virtual.jpg` | KAT Walk Omni-directional VR Treadmill (recortada) | Tim Sheerman-Chase | CC BY 2.0 |
+| `hero.jpg` | Rennsimulator Playseat Gamescom (versión de 1920 px, recortada) | dronepicr | CC BY 2.0 |

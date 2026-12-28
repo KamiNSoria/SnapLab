@@ -97,3 +97,8 @@ ol.detalle-lista { list-style: decimal !important; }
   .detalle-visual { padding: 1.5rem; }
   .detalle-visual img { max-height: 220px; }
 }
+
+a.detalle-proyecto { color: inherit; text-decoration: none; transition: border-color 0.25s ease, transform 0.25s ease; }
+a.detalle-proyecto:hover { border-color: var(--rojo); transform: translateY(-2px); }
+a.detalle-proyecto span { color: var(--rojo-oscuro); }
+.detalle-vacio { font-size: 0.82rem; color: var(--gris); }
